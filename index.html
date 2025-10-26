@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сельскохозяйственный симулятор</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Сельскохозяйственный симулятор</h1>
+            <div class="tools">
+                <button id="shovel" class="tool active" data-tool="shovel">🪚 Лопата</button>
+                <button id="water" class="tool" data-tool="water">🪣 Ведро (вода)</button>
+                <button id="bucket" class="tool" data-tool="bucket">🪣 Ведро (забор)</button>
+                <select id="seeds" class="tool">
+                    <option value="">-- Выберите семена --</option>
+                    <option value="swamp">🌿 Болотник</option>
+                    <option value="potato">🥔 Картошка</option>
+                    <option value="cactus">🌵 Кактус</option>
+                </select>
+            </div>
+            <div class="stats">
+                <div>Влажность клетки: <span id="cell-moisture">0</span>%</div>
+                <div>Выбранный инструмент: <span id="current-tool">Лопата</span></div>
+            </div>
+        </header>
+
+        <main>
+            <div class="grid" id="game-grid"></div>
+        </main>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
